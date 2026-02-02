@@ -1,0 +1,7 @@
+{
+  "name": "FluentAI - English Tutor",
+  "description": "An advanced, dialogue-focused English learning application with real-time AI corrections and infinite conversational practice.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
